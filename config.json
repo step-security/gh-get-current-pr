@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "8BitJonny/gh-get-current-pr",
+    "synced_tag": "4.0.0",
+    "synced_commit": "4056877062a1f3b624d5d4c2bedefa9cf51435c9",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "all"
+  }
+}
